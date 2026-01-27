@@ -1,0 +1,25 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "playwright framwork end to end",
+  "homepage": "https://github.com/bishwaroopchk/playwright#readme",
+  "bugs": {
+    "url": "https://github.com/bishwaroopchk/playwright/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bishwaroopchk/playwright.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "dependencies": {
+    "playwright": "^1.56.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0"
+  }
+}
